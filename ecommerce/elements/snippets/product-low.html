@@ -3,6 +3,12 @@
 
 	<div class="item">
 		<a href="{{ item.link }}" class="flex product-low">
+      {% if item.price_offer and settings.tag_desconto %}
+                    {% set porcentagemDesconto = 100 - ( item.price_offer / item.price ) * 100 %}
+                    {% if porcentagemDesconto < 100 %}
+                        <div class="discount-line">{{ porcentagemDesconto|number_format }}% OFF</div>
+                    {% endif %}  
+                {% endif %}
 			<div class="image">
 				<img class="swiper-lazy" data-src="{{ item.images[0].large }}" alt="{{ item.name }}">
 			</div>
