@@ -13102,25 +13102,25 @@ fieldset {
   }
 }
 
-li[data-id="73"] {
-  a {
-    background: linear-gradient(
-      90deg,
-      rgb(241, 85, 0) 0%,
-      rgb(255, 111, 0) 20%,
-      rgb(255, 183, 15) 39%,
-      rgba(249, 244, 180, 1) 50%,
-      rgb(232, 97, 0) 60%,
-      rgb(236, 93, 32) 80%,
-      rgb(186, 99, 62) 100%
-    );
-    -webkit-background-clip: text;
-    -webkit-text-fill-color: transparent;
-    animation: shine 3s infinite;
-    background-size: 200%;
-    background-position: left;
-  }
-}
+// li[data-id="73"] {
+//   a {
+//     background: linear-gradient(
+//       90deg,
+//       rgb(241, 85, 0) 0%,
+//       rgb(255, 111, 0) 20%,
+//       rgb(255, 183, 15) 39%,
+//       rgba(249, 244, 180, 1) 50%,
+//       rgb(232, 97, 0) 60%,
+//       rgb(236, 93, 32) 80%,
+//       rgb(186, 99, 62) 100%
+//     );
+//     -webkit-background-clip: text;
+//     -webkit-text-fill-color: transparent;
+//     animation: shine 3s infinite;
+//     background-size: 200%;
+//     background-position: left;
+//   }
+// }
 @keyframes shine {
   to {
     background-position: right;
@@ -13525,6 +13525,7 @@ div[class~="14a7e59ed27d1642ea26488a8dc287ae"],
 @import "base";
 @import "form-steps";
 @import "lensvariables";
+@import "temp";
 
 .container-lens-variables {
   margin-bottom: 2rem;
