@@ -5903,6 +5903,26 @@ input[size] {
   }
 }
 
+.bg-cat {
+  .box-text {
+    .botao-commerce {
+      background-color: #193375!important;
+      border-radius: 10px;
+    }
+  }
+  .list-cat {
+    .item {
+      .price {
+        color: #000;
+      }
+      .view {
+        background-color: #193375!important;
+      border-radius: 10px;
+      }
+    }
+  }
+}
+
 @media (max-width: 650px) {
   .bg-cat .prev,
   .bg-cat .next {
@@ -13525,7 +13545,7 @@ div[class~="14a7e59ed27d1642ea26488a8dc287ae"],
 @import "base";
 @import "form-steps";
 @import "lensvariables";
-@import "temp";
+
 
 .container-lens-variables {
   margin-bottom: 2rem;
