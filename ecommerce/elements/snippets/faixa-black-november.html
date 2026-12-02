@@ -1,0 +1,96 @@
+<!-- ===== FAIXA BLACK NOVEMBER (cole onde quiser na home) ===== -->
+<style>
+  .bn-faixa {
+    margin-top: 2.4rem;
+    background: #22096F;
+    color: #fff;
+    overflow: hidden;
+    white-space: nowrap;
+    width: 100%;
+    padding: clamp(5px, 1.2vw, 11px) 0;
+    font-family: "Arial Black", Impact, Helvetica, sans-serif;
+    /* cresce com a tela: mín. 13px (celular), máx. 22px (telão) */
+    font-size: clamp(13px, 0.9vw + 10px, 22px);
+    font-weight: 700;
+    letter-spacing: 0.25em;
+    text-transform: uppercase;
+    line-height: 1;
+    box-shadow: rgba(0, 212, 212, 0.66) 4px 4px 0px -1px !important;
+  }
+
+  .bn-faixa__trilho {
+    display: inline-flex;
+    width: max-content;
+    animation: bn-rolar 25s linear infinite;
+  }
+
+  /* pausa ao passar o mouse (remova se não quiser) */
+  .bn-faixa:hover .bn-faixa__trilho {
+    animation-play-state: paused;
+  }
+
+  .bn-faixa__item {
+    display: inline-block;
+    padding: 0 1.2em;
+  }
+
+  /* separador entre as palavras */
+/* Itens ímpares */
+.bn-faixa__item:nth-child(odd)::after {
+    content: "\1F453";
+    margin-left: 2.4em;
+    opacity: 1;
+    color: rgba(0, 212, 212, 1);
+}
+
+/* Itens pares */
+.bn-faixa__item:nth-child(even)::after {
+    content: "\1F576";
+    margin-left: 2.4em;
+    opacity: 1;
+    color: rgba(0, 212, 212, 1);
+}
+
+  /* O trilho tem 2 blocos idênticos; mover -50% gera o loop sem emendas */
+  @keyframes bn-rolar {
+    from { transform: translateX(0); }
+    to   { transform: translateX(-50%); }
+  }
+
+  /* acessibilidade: para a animação para quem prefere menos movimento */
+  @media (prefers-reduced-motion: reduce) {
+    .bn-faixa__trilho { animation: none; }
+  }
+
+  /* celular: letras um pouco mais juntas e rolagem mais rápida */
+  @media (max-width: 600px) {
+    .bn-faixa { letter-spacing: 0.18em; margin-top: 0rem!important;}
+    .bn-faixa__trilho { animation-duration: 18s; }
+  }
+
+  /* telas muito grandes: rolagem mais lenta para não ficar acelerada */
+  @media (min-width: 1600px) {
+    .bn-faixa__trilho { animation-duration: 35s; }
+  }
+</style>
+
+<div class="bn-faixa" role="marquee" aria-label="Black November">
+  <div class="bn-faixa__trilho">
+    <!-- Bloco 1 -->
+    <span class="bn-faixa__item">PRODUTOS ORIGINAIS</span>
+    <span class="bn-faixa__item">FRETE GRÁTIS SP* - ACIMA DE R$150</span>
+    <span class="bn-faixa__item">5% DE DESCONTO COM PIX</span>
+    <span class="bn-faixa__item">Até 50% OFF</span>
+    <span class="bn-faixa__item">5% DE CASHBACK</span>
+    <span class="bn-faixa__item">Até 10x sem juros</span>
+
+    <!-- Bloco 2 (idêntico ao 1, necessário para o loop) -->
+    <span class="bn-faixa__item" aria-hidden="true">PRODUTOS ORIGINAIS</span>
+    <span class="bn-faixa__item" aria-hidden="true">FRETE GRÁTIS SP* - ACIMA DE R$150</span>
+    <span class="bn-faixa__item" aria-hidden="true">5% DE DESCONTO COM PIX</span>
+    <span class="bn-faixa__item" aria-hidden="true">Até 50% OFF</span>
+    <span class="bn-faixa__item" aria-hidden="true">5% DE CASHBACK</span>
+    <span class="bn-faixa__item" aria-hidden="true">Até 10x sem juros</span>
+  </div>
+</div>
+<!-- ===== FIM DA FAIXA ===== -->

@@ -1,0 +1,179 @@
+.title-section {
+  > span {
+    background: #000;
+    color: #fff;
+    padding: 0 0.5rem;
+    -webkit-box-shadow: 5px 5px 0px -1px #00d4d4a8;
+    box-shadow: 5px 5px 0px -1px #00d4d4a8;
+    &::before {
+      background-color: #000;
+    }
+  }
+}
+
+.discount-line {
+  background-color: #000;
+  box-shadow: rgba(0, 212, 212, 0.66) 3px 3px 0px -1px;
+}
+
+.add-cart .action {
+  background-color: #000;
+  box-shadow: rgba(0, 212, 212, 0.66) 4px 4px 0px -1px;
+  border-radius: 0;
+  &:hover {
+    background-color: var(--button_cat_list_hover) !important;
+    color: #fff;
+  }
+}
+
+.product .product-payment .preco-avista {
+  background-color: #000;
+  box-shadow: rgba(0, 212, 212, 0.66) 4px 4px 0px -1px;
+  border-radius: 0;
+}
+
+div.product-payment {
+  .ai-fotopaulo-vitrine .pfm-pix-badge {
+    background-color: #000 !important;
+    box-shadow: rgba(0, 212, 212, 0.66) 4px 4px 0px -1px !important;
+    border-radius: 0 !important;
+  }
+}
+
+.product .seal.featured {
+  background-color: #000 !important;
+}
+
+.buttons-list {
+  li {
+    a {
+      background-color: #000;
+    }
+  }
+}
+
+.bg-cat {
+  .box-text {
+    .botao-commerce {
+      background-color: #000 !important;
+      box-shadow: rgba(0, 212, 212, 0.66) 4px 4px 0px -1px !important;
+      border-radius: 0 !important;
+    }
+  }
+  .list-cat {
+    .item {
+      .price {
+        color: #000;
+      }
+      .view {
+        background-color: #000 !important;
+        box-shadow: rgba(0, 212, 212, 0.66) 4px 4px 0px -1px !important;
+        border-radius: 0 !important;
+      }
+    }
+  }
+}
+
+.footer {
+  background: #222222;
+  .newsletter {
+    &::before {
+      background: #000;
+    }
+    input[name="email"] {
+      border-radius: 0;
+      box-shadow: rgba(0, 212, 212, 0.66) 4px 4px 0px -1px !important;
+    }
+    .news-button {
+      background: #fff;
+      color: #000;
+      border-radius: 0;
+      box-shadow: rgba(0, 212, 212, 0.66) 4px 4px 0px -1px !important;
+    }
+  }
+  .copy {
+    background-color: #222 !important;
+  }
+}
+
+// PRODUCT PAGE
+form[id="form_comprar"] {
+  #product-priceBox {
+    #produto_preco {
+      #info_preco {
+        .preco-avista {
+          background-color: #000 !important;
+          box-shadow: rgba(0, 212, 212, 0.66) 4px 4px 0px -1px !important;
+          border-radius: 0 !important;
+        }
+      }
+    }
+  }
+  #product-form-box {
+    #bt_comprar {
+      button[id="button-buy"] {
+        background-color: #000!important;
+        box-shadow: rgba(0, 212, 212, 0.66) 4px 4px 0px -1px !important;
+        border-radius: 0 !important;
+        &:hover {
+          background-color: var(--button_cat_list_hover) !important;
+        }
+      }
+    }
+  }
+}
+.box-price {
+  border-radius: 0!important;
+  input[name="quant"] {
+    border-radius: 0!important;
+    border: 1px solid #000;
+    color: #000;
+  }
+}
+.new-frete {
+  label {
+    svg {
+      fill: #000;
+    }
+    .text {
+      color: #000;
+    }
+  }
+  .submit-frete {
+    background-color: #000 !important;
+    box-shadow: rgba(0, 212, 212, 0.66) 4px 4px 0px -1px !important;
+    border-radius: 0 !important;
+  }
+}
+
+.header .cart-header .number {
+  background-color: #000 !important;
+    box-shadow: rgba(0, 212, 212, 0.66) 4px 4px 0px -1px !important;
+    border-radius: 0 !important;
+}
+.nav .list > li:hover > a {
+  background-color: #d9d9d9;
+}
+
+nav {
+  li[data-id="73"] {
+    a {
+      background: #000!important;
+      color: #FFF!important;
+      box-shadow: rgba(0, 212, 212, 0.66) 4px 4px 0px -1px !important;
+    }
+  }
+}
+
+
+// CATEGORY PAGE
+.catalog-name {
+  color: #000;
+
+}
+.filter__button{
+  background-color: #000 !important;
+    box-shadow: rgba(0, 212, 212, 0.66) 4px 4px 0px -1px !important;
+    border-radius: 0 !important;
+}
+

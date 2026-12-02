@@ -1,3 +1,4 @@
+{% element 'snippets/faixa-black-november' %}
 <div class="content-home">
     <div class="container">
 
@@ -7,17 +8,32 @@
           {% set bestsellers = Products({
             'filter': ['available'],
             'limit': 36,
-            'order': {'quantity_sold': 'asc'},
-            'categories': [555],
+            'order': 'rand',
+            'categories': [559],
           }) %}
         <div class="section-showcase" id="container-sellers">
             {% element 'showcase' {
                 "products": bestsellers,
-                "showcaseTitle": "Mais vendidos",
+                "showcaseTitle": "Últimas peças",
                 "slide": settings.carrosel_index
             } %}
         </div>
     </div>
+    <div class="container">
+      {% set combos = Products({
+        'filter': ['available'],
+        'limit': 36,
+        'order': 'rand',
+        'categories': [569],
+      }) %}
+    <div class="section-showcase" id="container-sellers">
+        {% element 'showcase' {
+            "products": combos,
+            "showcaseTitle": "Armações + Lentes Maxxee",
+            "slide": settings.carrosel_index
+        } %}
+    </div>
+</div>
     <div class="container section-showcase">
       <h2 class="title-section">
         <span>Escolha por valor</span>
