@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="180" height="220" viewBox="0 0 180 220">
+  <title>Papai Noel minimalista — vetor</title>
+
+  <style>
+    .olho {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: piscar 3.6s infinite;
+    }
+    #olho-direito { animation-delay: 0.08s; }
+    @keyframes piscar {
+      0%,  8%, 10%, 48%, 50%, 100% { transform: scaleY(1); }
+      9%, 49% { transform: scaleY(0.08); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .olho { animation: none; }
+    }
+  </style>
+
+  <g id="santa">
+    <!-- Corpo, rosto e barba em uma silhueta -->
+    <path id="barba-corpo" fill="#FFF9E8"
+      d="M35 83 H145
+         C154 103 162 132 162 158
+         C162 193 135 215 90 215
+         C45 215 18 193 18 158
+         C18 132 26 103 35 83 Z"/>
+    <!-- Gorro -->
+    <path id="gorro" fill="#F45D50"
+      d="M38 88 L90 14 L142 88 Z"/>
+    <!-- Pompom -->
+    <circle id="pompom" cx="90" cy="14" r="12" fill="#FFF9E8"/>
+    <!-- Faixa do gorro -->
+    <path id="faixa" fill="#FFF9E8"
+      d="M31 78 H149 V101 H31 Z"/>
+    <!-- Área do rosto -->
+    <path id="rosto" fill="#F7B6B8"
+      d="M45 101 H135 V117
+         C135 130 124 139 111 139
+         H69 C56 139 45 130 45 117 Z"/>
+    <!-- Olhos -->
+    <ellipse class="olho" id="olho-esquerdo" cx="76" cy="119" rx="5.5" ry="7" fill="#302B2B"/>
+    <ellipse class="olho" id="olho-direito" cx="104" cy="119" rx="5.5" ry="7" fill="#302B2B"/>
+    <!-- Nariz -->
+    <circle id="nariz" cx="90" cy="137" r="9" fill="#F45D50"/>
+  </g>
+</svg>

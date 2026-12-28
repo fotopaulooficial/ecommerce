@@ -1,0 +1,417 @@
+// colors
+$red: #c8102e;
+$green: #1e5631;
+
+.bar-top {
+  background-color: $red;
+}
+// HEADER
+header {
+  .account {
+    font-size: 1rem;
+    cursor: pointer;
+    position: relative;
+    color: var(--header_text_top);
+    padding: 16px 0;
+    transition: color ease-in-out .3s;
+    display: flex;
+    align-items: center;
+
+    background-image: url("../img/icon-user-christmas.png");
+    background-position: left center;
+    background-repeat: no-repeat;
+    background-size: 44px;
+
+    padding-right: 40px;
+    svg {
+      visibility: hidden;
+    }
+  }
+  .cart-header {
+    .area {
+      background: url(../img/presente_surpresa_animado.svg) left center no-repeat;
+      background-size: 78%;
+      .icon {
+        visibility: hidden;
+        
+      }
+      .number {
+        background-color: $red!important;
+        box-shadow: $green 4px 4px 0px -1px!important;
+        border-radius: 50%!important;
+      }
+    }
+  }
+}
+.modal-white .botao-commerce:not(.botao-sob-consulta){
+  background-color: $red!important;
+  box-shadow: $green 4px 4px 0px -1px!important;
+}
+
+
+.title-section {
+  > span {
+    // background: #000;
+    color: #fff;
+    padding: 0 0.5rem;
+    -webkit-box-shadow: 5px 5px 0px -1px $green;
+    // box-shadow: 5px 5px 0px -1px #00d4d4a8;
+    background-color: $red;
+    box-shadow: $green 4px 4px 0px -1px;
+    &::before {
+      background-color: $red;
+    }
+  }
+}
+
+.discount-line {
+  background-color: $green;
+  box-shadow: rgba(0, 212, 212, 0.66) 3px 3px 0px -1px;
+}
+
+.add-cart .action {
+  background-color: $red;
+  box-shadow: $green 4px 4px 0px -1px;
+  border-radius: 0;
+  &:hover {
+    background-color: $green !important;
+    box-shadow: $red 4px 4px 0px -1px;
+    color: #fff;
+  }
+}
+
+.product .product-payment .preco-avista {
+  background-color: $green;
+  box-shadow: $red 4px 4px 0px -1px;
+  border-radius: 0;
+}
+
+div.product-payment {
+  .ai-fotopaulo-vitrine .pfm-pix-badge {
+    background-color: #000 !important;
+    box-shadow: rgba(0, 212, 212, 0.66) 4px 4px 0px -1px !important;
+    border-radius: 0 !important;
+  }
+}
+
+.product .seal.featured {
+  background-color: $red !important;
+}
+
+.buttons-list {
+  li {
+    a {
+      background-color: $green;
+      &:hover {
+        background-color: $red !important;
+      }
+    }
+  }
+}
+
+.bg-cat {
+  .box-text {
+    .botao-commerce {
+      background-color: $red !important;
+      box-shadow: $green 4px 4px 0px -1px !important;
+      border-radius: 0 !important;
+    }
+  }
+  .list-cat {
+    .item {
+      .price {
+        color: #000;
+      }
+      .view {
+        background-color: $red !important;
+        box-shadow: $green 4px 4px 0px -1px !important;
+        border-radius: 0 !important;
+      }
+    }
+  }
+}
+
+.item {
+  .product.nb {
+    background-image:
+      linear-gradient(#ffffff, #ffffff),
+      /* Fundo interno sólido (pode ser outra imagem) */ url("../img/pina2.png"); /* Imagem que aparecerá na borda */
+
+    background-origin: border-box;
+    background-clip: padding-box, border-box;
+    background-repeat: repeat;
+  }
+}
+
+// SECTIONS HOME
+.content-home {
+  > .container {
+    > div:nth-of-type(1) {
+      &::after {
+        content: "";
+        width: 100%;
+        height: 100px;
+        display: block;
+        background: url(../img/pina2.png) left center / contain round;
+        background-repeat: repeat-x;
+        background-size: calc(100% / 3) auto;
+      }
+    }
+    #container-sellers {
+      &::after {
+        content: "";
+        width: 100%;
+        height: 100px;
+        display: block;
+        background: url(../img/natal2.png) left center / contain round;
+        margin-top: 4rem;
+        background-repeat: repeat-x;
+        background-size: calc(100% / 3) auto;
+      }
+    }
+    > div:nth-of-type(2) {
+      &::after {
+        content: "";
+        width: 100%;
+        height: 100px;
+        display: block;
+        background: url(../img/pina2.png) left center / contain round;
+        background-repeat: repeat-x;
+        background-size: calc(100% / 3) auto;
+      }
+    }
+  }
+}
+
+.footer {
+  background: $red;
+  .newsletter {
+    &::before {
+      background: $green;
+    }
+    input[name="email"] {
+      border-radius: 0;
+      box-shadow: rgba(0, 212, 212, 0.66) 4px 4px 0px -1px !important;
+    }
+    .news-button {
+      background: #fff;
+      color: #000;
+      border-radius: 0;
+      box-shadow: rgba(0, 212, 212, 0.66) 4px 4px 0px -1px !important;
+    }
+  }
+  .copy {
+    background-color: #222 !important;
+  }
+}
+
+// PRODUCT PAGE
+form[id="form_comprar"] {
+  #product-priceBox {
+    #produto_preco {
+      #info_preco {
+        .preco-avista {
+          background-color: $red !important;
+          box-shadow: $green 4px 4px 0px -1px !important;
+          border-radius: 0 !important;
+        }
+      }
+    }
+  }
+  #product-form-box {
+    #bt_comprar {
+      button[id="button-buy"] {
+        background-color: $red !important;
+        box-shadow: $green 4px 4px 0px -1px !important;
+        border-radius: 0 !important;
+        &:hover {
+          background-color: var(--button_cat_list_hover) !important;
+        }
+      }
+    }
+  }
+}
+.box-price {
+  border-radius: 0 !important;
+  input[name="quant"] {
+    border-radius: 0 !important;
+    border: 1px solid #000;
+    color: #000;
+  }
+}
+.new-frete {
+  label {
+    svg {
+      fill: #000;
+    }
+    .text {
+      color: #000;
+    }
+  }
+  .submit-frete {
+    background-color: #000 !important;
+    box-shadow: rgba(0, 212, 212, 0.66) 4px 4px 0px -1px !important;
+    border-radius: 0 !important;
+  }
+}
+
+.header .cart-header .number {
+  background-color: #000 !important;
+  box-shadow: rgba(0, 212, 212, 0.66) 4px 4px 0px -1px !important;
+  border-radius: 0 !important;
+}
+.nav .list > li:hover > a {
+  background-color: #d9d9d9;
+}
+
+nav {
+  li[data-id="73"] {
+    a {
+      position: relative;
+      overflow: hidden;
+      isolation: isolate;
+
+      color: $red !important;
+      box-shadow: $green 4px 4px 0px -1px !important;
+
+      img {
+        display: none !important;
+      }
+
+      // Papai Noel como background
+      background: $red url("../img/papai_noel_piscando.svg") center center
+        no-repeat !important;
+      background-size: 95% !important;
+
+      .name {
+        height: 0;
+        overflow: hidden;
+      }
+
+      // Camada de neve
+      &::before,
+      &::after {
+        content: "";
+        position: absolute;
+        inset: -100% 0 0;
+        pointer-events: none;
+        z-index: 2;
+        background-repeat: repeat;
+      }
+
+      // Flocos menores e mais rápidos
+      &::before {
+        opacity: 0.85;
+        background-image:
+          radial-gradient(2px 2px at 20px 30px, white 98%, transparent),
+          radial-gradient(3px 3px at 65px 80px, white 98%, transparent),
+          radial-gradient(2px 2px at 110px 45px, white 98%, transparent);
+        background-size: 130px 110px;
+        animation: neve-vento-1 7s linear infinite;
+      }
+
+      // Flocos maiores e mais lentos
+      &::after {
+        opacity: 0.75;
+        background-image:
+          radial-gradient(3px 3px at 35px 50px, white 98%, transparent),
+          radial-gradient(2px 2px at 90px 20px, white 98%, transparent);
+        background-size: 150px 130px;
+        animation: neve-vento-2 10s linear infinite;
+      }
+    }
+  }
+}
+
+@keyframes neve-vento-1 {
+  0% {
+    transform: translate(0, 0);
+  }
+  25% {
+    transform: translate(12px, 50%);
+  }
+  50% {
+    transform: translate(-8px, 100%);
+  }
+  75% {
+    transform: translate(10px, 150%);
+  }
+  100% {
+    transform: translate(-5px, 200%);
+  }
+}
+
+@keyframes neve-vento-2 {
+  0% {
+    transform: translate(0, 0);
+  }
+  30% {
+    transform: translate(-15px, 60%);
+  }
+  65% {
+    transform: translate(12px, 130%);
+  }
+  100% {
+    transform: translate(-10px, 200%);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  nav li[data-id="73"] a::before,
+  nav li[data-id="73"] a::after {
+    animation: none;
+  }
+}
+
+// CATEGORY PAGE
+.catalog-name {
+  color: #000;
+}
+.filter__button {
+  background-color: #000 !important;
+  box-shadow: rgba(0, 212, 212, 0.66) 4px 4px 0px -1px !important;
+  border-radius: 0 !important;
+}
+
+
+
+@media (max-width: 1024px) {
+  .content-home {
+    > .container {
+      > div:nth-of-type(1) {
+        &::after {
+          content: "";
+          width: 100%;
+          height: 100px;
+          display: block;
+          background: url(../img/pina2.png) left center / contain round;
+          background-repeat: repeat-x;
+          background-size: calc(100%) auto;
+        }
+      }
+      #container-sellers {
+        &::after {
+          content: "";
+          width: 100%;
+          height: 100px;
+          display: block;
+          background: url(../img/natal2.png) left center / contain round;
+          margin-top: 4rem;
+          background-repeat: repeat-x;
+          background-size: calc(100%) auto;
+        }
+      }
+      > div:nth-of-type(2) {
+        &::after {
+          content: "";
+          width: 100%;
+          height: 100px;
+          display: block;
+          background: url(../img/pina2.png) left center / contain round;
+          background-repeat: repeat-x;
+          background-size: calc(100%) auto;
+        }
+      }
+    }
+  }
+}
